@@ -1,4 +1,4 @@
-Welcome to the open-data-streams wiki! Please see the table of contents to the right here:
+Welcome to the open-data-streams wiki! 
 
 
 [What is Open Data STREAMS?](What-is-Open-Data-STREAMS)
