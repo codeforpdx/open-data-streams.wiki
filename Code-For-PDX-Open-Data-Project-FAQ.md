@@ -46,6 +46,7 @@ https://www.smartcitypdx.com/open-data-program
 Datasets are typically submitted as comma-separated value (CSV) files. Along with the CSV files, some metadata file(s) must be included as part of the dataset. More detail about the metadata can be found in the PORTLAND OPEN DATA HANDBOOK.
 
 ### Where will the datasets be published?
+Possible targets for the open data project include http://www.civicapps.org/datasets
 
 
 
