@@ -42,8 +42,10 @@ Bureau data manager uploads the dataset, and fills in metadata form. The data fa
 ### Where can I find a copy of the PORTLAND OPEN DATA HANDBOOK?
 https://www.smartcitypdx.com/open-data-program
 
-### What must be include with a dataset submitted for publication on the PDX open data portal?
-Datasets are typically submitted as comma separated value (CSV) files. Along with the CSV files some meta data files must be included. More detail about the meta data can be found in the PORTLAND OPEN DATA HANDBOOK.
+### What must be included with a dataset submitted for publication on the PDX open data portal?
+Datasets are typically submitted as comma-separated value (CSV) files. Along with the CSV files, some metadata file(s) must be included as part of the dataset. More detail about the metadata can be found in the PORTLAND OPEN DATA HANDBOOK.
+
+### Where will the datasets be published?
 
 
 
