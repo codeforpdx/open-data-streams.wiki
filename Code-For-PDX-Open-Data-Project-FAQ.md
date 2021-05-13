@@ -38,11 +38,11 @@ Bureau data manager uploads the dataset, and fills in metadata form. The data fa
 
 Bureau data manager uploads the dataset, and fills in metadata form. The data fails the quality or integrity assessment or both. From experience, we know how to transform that data and have written scripts that always run for this data source.
 
-# FAQ
-## Where can I find a copy of the PORTLAND OPEN DATA HANDBOOK?
+## FAQ
+### Where can I find a copy of the PORTLAND OPEN DATA HANDBOOK?
 https://www.smartcitypdx.com/open-data-program
 
-## What must be include with a dataset submitted for publication on the PDX open data portal?
+### What must be include with a dataset submitted for publication on the PDX open data portal?
 Datasets are typically submitted as comma separated value (CSV) files. Along with the CSV files some meta data files must be included. More detail about the meta data can be found in the PORTLAND OPEN DATA HANDBOOK.
 
 
