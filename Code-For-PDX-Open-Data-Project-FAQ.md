@@ -4,9 +4,9 @@ This is an introduction to the CodeForPdx Open Data project for prospective volu
 ## Overview
 Currently, data that is gathered by Portland’s various bureaus (traffic sensor data, crime data, environmental data, etc) is stored in disparate sources and has varying formats. By creating metadata that has a consistent format, datasets can be stored and examined systematically. Much of this data will also be made available to the public for analysis and the improvement of the city.
 
-We propose web-application to serve as the entrypoint for new datasets and prepare them for publication to an open (public) site. The long term is to add tools supporting data quality, integrity, privacy, data descriptors to the data publication pipeline,
+We propose web application to serve as the entry point for new datasets and prepare them for publication to an open (public) site. The long term is to add tools supporting data quality, integrity, privacy, data descriptors to the data publication pipeline,
 
-Another important goal  is to connect data governance  to users and stakeholders.
+Another important goal is to connect data governance to users and stakeholders.
 
 Code for PDX and volunteers will help maintain and upgrade the framework. Volunteers will also develop tools and features for data curation and assessment. Our current implementation uses Django for front and backend, Postgres, and includes an API, and runs in Docker containers.
 
@@ -22,9 +22,9 @@ At this stage we access the raw dataset and the metadata for integrity, quality,
 
 The integrity tests assess whether the data is properly formatted (syntactically correct).
 
-The quality tests whether the value conforms to the datatype for the column. Data values are also checked for proper  format. Values should also make sense in context (data typing and semantics)
+The quality tests whether the value conforms to the datatype for the column. Data values are also checked for proper format. Values should also make sense in context (data typing and semantics)
 
-The privacy tests assures that the data is free from privacy restrictions
+The privacy tests assure that the data is free from privacy restrictions
 These will probably be coded in python, numpy, and pandas.
 
 ### Publishing
@@ -32,10 +32,18 @@ We do not yet know what our role in the publishing process at The City Of Portla
 
 
 ## Use Cases
-Bureau data manager uploads the dataset, and fills in metadata form. That data quality satisfies the assessment. A data package is constructed for the data and the dataset status is updated indicating it can be published. 
+Bureau data manager uploads the dataset and fills in the metadata form. That data quality satisfies the assessment. A data package is constructed for the data and the dataset status is updated indicating it can be published. 
 
-Bureau data manager uploads the dataset, and fills in metadata form. The data fails the quality assessment. The data manager is contacted to help make corrections. When the data quality is improved the process 
+Bureau data manager uploads the dataset, and fills in metadata form. The data fails the quality assessment. The data manager is contacted to help make corrections. When the data quality has improved the process 
 
-Bureau data manager uploads the dataset, and fills in metadata form. The data fails the quality or integrity assessment or both. From experience we know how to transform that data and have written scripts that alway run for this data source.
+Bureau data manager uploads the dataset, and fills in metadata form. The data fails the quality or integrity assessment or both. From experience, we know how to transform that data and have written scripts that always run for this data source.
+
+# FAQ
+## Where can I find a copy of the PORTLAND OPEN DATA HANDBOOK?
+https://www.smartcitypdx.com/open-data-program
+
+## What must be include with a dataset submitted for publication on the PDX open data portal?
+Datasets are typically submitted as comma separated value (CSV) files. Along with the CSV files some meta data files must be included. More detail about the meta data can be found in the PORTLAND OPEN DATA HANDBOOK.
+
 
 
